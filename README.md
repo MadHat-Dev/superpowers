@@ -23,6 +23,7 @@ Superpowers is a complete software development methodology for your coding agent
   - [Qwen Code](#qwen-code)
   - [Hermes Agent](#hermes-agent)
   - [Muse](#muse)
+  - [Kilo](#kilo)
 - [The Basic Workflow](#the-basic-workflow)
 - [When Something Goes Wrong](#when-something-goes-wrong)
 - [Community](#community)
@@ -304,6 +305,20 @@ Superpowers is available as a native Muse plugin — same repo, same skills, all
   ```
 
 Restart any active Muse sessions after installing so the `SessionStart` hook takes effect — skills are active immediately, hooks require approval on first install. To verify, start a fresh session and send `Let's make a react todo list` — a working install auto-triggers `brainstorming` before any code is written. Version is tracked in `.version-bump.json` so `scripts/bump-version.sh` keeps it in sync.
+
+### Kilo
+
+Kilo runs on the OpenCode V2 runtime, so Superpowers loads through the same shared V2 plugin (`index.js` directory form → `.opencode/plugins/superpowers.js`): skills register natively and the `using-superpowers` bootstrap injects at session start.
+
+- Clone this repository, then add its absolute path as a directory plugin in your Kilo config (`~/.config/kilo2/kilo2.json`, or a project `kilo2.json`):
+
+  ```jsonc
+  {
+    "plugins": ["/path/to/superpowers"]
+  }
+  ```
+
+- Start a fresh session after editing the config. To verify, send `Let's make a react todo list` — a working install auto-triggers `brainstorming` before any code is written. Tool mapping: [docs](skills/using-superpowers/references/kilo-tools.md) (`references/kilo-tools.md`).
 
 ## The Basic Workflow
 

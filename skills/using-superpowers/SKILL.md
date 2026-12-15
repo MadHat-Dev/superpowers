@@ -59,6 +59,8 @@ If your harness appears here, read its reference file for special instructions:
 - Antigravity: `references/antigravity-tools.md`
 - Hermes Agent: `references/hermes-tools.md`
 - Muse: `references/muse-tools.md`
+- Gemini CLI: `references/gemini-tools.md`
+- Kilo: `references/kilo-tools.md`
 
 ## User Instructions
 
