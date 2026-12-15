@@ -378,6 +378,7 @@ Superpowers is built by [Jesse Vincent](https://blog.fsck.com) and the rest of t
 **Meta**
 - **writing-skills** - Create new skills following best practices (includes testing methodology)
 - **using-superpowers** - Introduction to the skills system
+- **using-vercel-ai-sdk** - Building AI features with the Vercel AI SDK (configured in `lib/ai.js`; see [docs/vercel-ai-sdk.md](docs/vercel-ai-sdk.md))
 
 ## Philosophy
 

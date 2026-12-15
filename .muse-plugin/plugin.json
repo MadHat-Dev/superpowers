@@ -59,6 +59,10 @@
         "path": "skills/using-superpowers/SKILL.md"
       },
       {
+        "id": "using-vercel-ai-sdk",
+        "path": "skills/using-vercel-ai-sdk/SKILL.md"
+      },
+      {
         "id": "verification-before-completion",
         "path": "skills/verification-before-completion/SKILL.md"
       },
